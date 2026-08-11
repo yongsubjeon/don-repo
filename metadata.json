@@ -1,0 +1,6 @@
+{
+  "name": "용섭이네 돈까스",
+  "description": "친근한 이름, 전문점다운 한 접시. 경기도 성남시 중원구에서 제대로 만든 돈까스 전문점 용섭이네 돈까스 공식 홈페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
